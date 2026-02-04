@@ -1,5 +1,8 @@
 package com.example.demo.repository;
 
-public class LoanTypeRepository {
-    
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.example.demo.model.LoanType;
+
+public interface LoanTypeRepository extends JpaRepository<LoanType, Long> {
 }
